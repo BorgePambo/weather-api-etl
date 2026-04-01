@@ -1,0 +1,11 @@
+.myvenv/
+
+.myvenv
+
+.myvenv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
